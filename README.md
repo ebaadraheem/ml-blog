@@ -14,7 +14,7 @@ Each post has its own folder here, with the exact code I ran and the results I r
 
 | Date | Post | Folder | Models / data |
 |---|---|---|---|
-| Dec 2026 | [My model learned to copy its name, not remember it](https://www.ebaadraheem.online/blog/my-model-learned-to-copy-its-name-not-remember-it) | [`/2026-12-identity-sft`](/2026-12-identity-sft) | [HF collection](https://huggingface.co/collections/YOUR-HF-USERNAME/identity-sft) |
+| Dec 2026 | [My model learned to copy its name, not remember it](https://www.ebaadraheem.online/blog/my-model-learned-to-copy-its-name-not-remember-it) | [`/identity-sft-pilot`](/identity-sft-pilot) | [HF collection](https://huggingface.co/collections/ebaad19/identity-sft-pilot) |
 
 
 ## Repository layout
@@ -23,8 +23,7 @@ Each post has its own folder here, with the exact code I ran and the results I r
 ml-blog/
 ├── README.md
 ├── LICENSE
-└── posts/
-    └── <yyyy-mm>-<topic>/
+└── <topic>/
         ├── README.md          # summary, results, how to rerun, link to the post
         ├── requirements.txt   # pinned versions for this post only
         ├── scripts/           # the exact code used
@@ -42,7 +41,7 @@ ml-blog/
 
 ```bash
 git clone https://github.com/YOUR-GITHUB-USERNAME/ml-blog.git
-cd ml-blog/posts/2026-12-identity-sft
+cd ml-blog/identity-sft-pilot
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
