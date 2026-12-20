@@ -12,9 +12,9 @@ Each post has its own folder here, with the exact code I ran and the results I r
 
 ## Posts
 
-| Date | Post | Folder | Models / data |
+| Date | Post | Models / data |
 |---|---|---|---|
-| Dec 2026 | [My model learned to copy its name, not remember it](https://www.ebaadraheem.online/blog/my-model-learned-to-copy-its-name-not-remember-it) | [`/identity-sft-pilot`](/identity-sft-pilot) | [HF collection](https://huggingface.co/collections/ebaad19/identity-sft-pilot) |
+| Dec 2026 | [My model learned to copy its name, not remember it](https://www.ebaadraheem.online/blog/my-model-learned-to-copy-its-name-not-remember-it) | [HF collection](https://huggingface.co/collections/ebaad19/identity-sft-pilot) |
 
 
 ## Repository layout
