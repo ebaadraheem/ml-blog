@@ -13,7 +13,7 @@ Each post has its own folder here, with the exact code I ran and the results I r
 ## Posts
 
 | Date | Post | Models / data |
-|---|---|---|---|
+|---|---|---|
 | Dec 2026 | [My model learned to copy its name, not remember it](https://www.ebaadraheem.online/blog/my-model-learned-to-copy-its-name-not-remember-it) | [HF collection](https://huggingface.co/collections/ebaad19/identity-sft-pilot) |
 
 
