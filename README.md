@@ -14,7 +14,7 @@ Each post has its own folder here, with the exact code I ran and the results I r
 
 | Date | Post | Folder | Models / data |
 |---|---|---|---|
-| Dec 2026 | [Who am I without the prompt? Giving a small model an identity with SFT](https://YOUR-SITE/blog/identity-sft) | [`posts/2026-12-identity-sft`](posts/2026-12-identity-sft) | [HF collection](https://huggingface.co/collections/YOUR-HF-USERNAME/identity-sft) |
+| Dec 2026 | [My model learned to copy its name, not remember it](https://www.ebaadraheem.online/blog/my-model-learned-to-copy-its-name-not-remember-it) | [`/2026-12-identity-sft`](/2026-12-identity-sft) | [HF collection](https://huggingface.co/collections/YOUR-HF-USERNAME/identity-sft) |
 
 
 ## Repository layout
