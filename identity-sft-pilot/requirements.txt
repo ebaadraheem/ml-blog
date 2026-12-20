@@ -1,0 +1,4 @@
+# Python 3.12. Versions used for the runs in the README.
+torch==2.15.0          # run with the CUDA 13.2 build
+transformers==5.27.1
+datasets==5.2.0
